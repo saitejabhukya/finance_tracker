@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card p-4 shadow">
+            <h3>👤 My Profile</h3>
+            <hr>
+            <p><strong>Username:</strong> {{ request.user.username }}</p>
+            <p><strong>Email:</strong> {{ request.user.email }}</p>
+            <p><strong>Phone:</strong> {{ profile.phone|default:"Not set" }}</p>
+            <p><strong>Preferred Currency:</strong> {{ profile.preferred_currency }}</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
